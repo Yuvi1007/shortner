@@ -21,7 +21,7 @@ export default function UrlShortener() {
 
       const data = await res.json();
       console.log(data)
-      setShortUrl(data.shortUrl || "Error generating URL");
+      setShortUrl(data.shortendUrl || "Error generating URL");
     } catch (err) {
       setShortUrl("Server error, please try again.");
     } finally {
